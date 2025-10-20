@@ -1,0 +1,66 @@
+"""
+Filename: simple_calculator.py
+Author: <LFontaine, Michael>
+Created: <08/28/2025>
+Instructor: Holtslander
+"""
+
+num1 = input("Please enter your first number without any commas.\n")
+num2 = input("Please enter your second number without any commas.\n")
+
+num1 = int(num1)
+num2 = int(num2)
+
+print(f"{num1} + {num2} = {num1 + num2}")
+print(f"{num1} - {num2} = {num1 - num2}")
+print(f"{num1} * {num2} = {num1 * num2}")
+print(f"{num1} / {num2} = {num1 // num2}")
+
+"""
+Filename: simple_calculator.py
+Author: <LFontaine, Michael>
+Created: <08/28/2025>
+Instructor: Holtslander
+"""
+
+num1 = input("Please enter your first number without any commas.\n")
+num2 = input("Please enter your second number without any commas.\n")
+
+num1 = int(num1)
+num2 = int(num2)
+
+print(f"{num1} + {num2} = {num1 + num2}")
+print(f"{num1} - {num2} = {num1 - num2}")
+print(f"{num1} * {num2} = {num1 * num2}")
+print(f"{num1} / {num2} = {num1 // num2}")
+
+num = input("Enter a number:\n")
+num = int(num)
+if num % 2 == 0:
+    print(f"{num} is an even number.")
+elif num % 5 == 0:
+    print(f"{num} is divisible by 5")
+else:
+    print(f"{num} is an odd number.")
+print("Done.")
+
+num1 = input("Please enter your first number without any commas.\n")
+op = input("Please enter your operator\n"
+            "+ for addition\n"
+            "- for subtraction\n"
+            "* for multiplication\n"
+            "/ for division\n")
+num2 = input("Please enter your second number without any commas.\n")
+
+num1 = int(num1)
+num2 = int(num2)
+
+
+if op == "+":
+    print(f"{num1} + {num2} = {num1 + num2}")
+elif op == "-":
+    print(f"{num1} - {num2} = {num1 - num2}")
+elif op == "*":
+    print(f"{num1} * {num2} = {num1 * num2}")
+elif op == "/":
+    print(f"{num1} / {num2} = {num1 // num2}")
